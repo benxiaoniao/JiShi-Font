@@ -40,6 +40,7 @@
 | `tools/inspect_char.py` | 单字精修检查器：结构树、子框 vs 实际落位、过挤/偏小告警、预览图 | 只运行 |
 | `tools/audit_font.py` | 全表体检打分（过挤/小件/密度），输出 `data/audit.tsv` 缺陷榜 | 只运行 |
 | `tools/gen_charset_gb18030.py` | GB 18030-2022 分级盘点、导出各级字表与缺口清单 | 只运行 |
+| `tools/lint_components.py` | 部件画法体检：一笔内横竖混合、闭合方框，按引用次数排序 | 只运行 |
 | `data/issues.tsv` | 缺陷台账（字/类型/严重度/负责方/状态/修复样张/证据/备注） | 高 |
 | `data/charset.json` | GB2312 字表，**纯字符串列表**（gen_charset.py 生成） | 不改 |
 | `dist/` | 产物：正式 TTF 与样张；test*.png/test.ttf、review/ 为中间文件 | 构建生成 |
@@ -56,6 +57,7 @@
 - 辅助函数：`H(y,x0,x1)` 横、`V(x,y0,y1)` 竖、`P(*pts,w=)` 折线、
   `Q(*pts,w=,prof=)` 曲线、`BOX()` 口框、`PIE()` 撇、`NA()` 捺、`DOT()` 点、
   `TI()` 提、`VG()` 竖钩、`WAN()` 竖弯钩（PIE/NA/DOT/VG/WAN 已发曲线+渐变）。
+- **横竖必须分笔**（v3 渲染按整笔中轴方向判笔型，横取 KE_H=0.56、竖取 KE_V=1.0）：`P((x0,y),(x1,y),(x1,y1))` 这种「上横接右竖」的一笔会被判成 other，横竖同宽，整字退回黑体观感。口框用 `BOX()`（已拆成四边各一笔），折线用 `H()`/`V() 拼。用 `tools/lint_components.py` 查。
 - 注册：`C('键名', 笔画...)`。**键名不带花括号**，如 `C('寒头', ...)`。
   曾把键名写成 `C('{寒头}')` 导致 lookup 失败——禁止再犯。
 - 位置变体：键名 `部件@role`（role=left/right/top/bottom/inner/middle/outer），
@@ -167,6 +169,7 @@ python 'D:\code\基石字型项目\tools\verify.py'
 
 ## 7. 已知坑（历史踩坑，禁止复现）
 
+- 一笔画「横→竖→横」的折线会让整笔判 other、横竖同粗（皿 上横、口框、月、讠、阝、山 都踩过）。写完部件先用 `lint_components.py` 过一遍。
 - 诊断工具的同层同名部件（⿲辛瓜辛）必须加 `#i` 序号区分，否则聚合墨迹框会
   把左右两个辛合成一个 880 宽的框，误报「过挤 31%」并掩盖真实问题。
 - inspect 的填充率要在**同一父坐标系**比（trace 记录 fit 后的 ink），拿子框

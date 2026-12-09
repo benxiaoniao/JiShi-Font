@@ -590,3 +590,14 @@ char	type	severity	owner	status	fix_specimen	evidence	note
 辨	结构错	B	P4(部件)	open	dist/review/ban_cmp.png	刂两竖间隙过小，窄框内折线件被压扁
 慈	结构错	B	P4(部件)	open	dist/review/xin_cmp.png	心@bottom 已修三点，⿱兹上部笔画粘连成团
 思恋念慧	结构错	B	P4(部件)	fixed	dist/review/xin_cmp.png	心@bottom 新变体，三点不再压扁
+蓝	画法错	A	P4(部件)	fixed	dist/review/pie3.png	皿上横原为折线首段(粗如竖)、臣中框原为闭合方框、𠂉 加@right变体
+篮	画法错	A	P4(部件)	fixed	dist/review/pie3.png	同上（借 监）
+监	画法错	A	P4(部件)	fixed	dist/review/pie3.png	同上
+滥	画法错	A	P4(部件)	fixed	dist/review/pie3.png	同上
+皿	画法错	A	P4(部件)	fixed	dist/review/min_plate2.png	上横改用 H()、底横收窄、四边分笔
+臣	画法错	A	P4(部件)	fixed	dist/review/min_plate2.png	中框由闭合方框改为两横+右短竖
+口日目田	画法错	A	P4(部件)	fixed	dist/review/box_check2.png	BOX() 一笔走四边导致横竖同粗，改为四边各一笔
+月	画法错	A	P4(部件)	fixed	dist/review/radical4.png	上横+右竖+钩一笔拆为 H/V/钩三笔
+讠	画法错	A	P4(部件)	fixed	dist/review/radical4.png	横折提一笔拆为 H/V/提三笔
+阝	画法错	A	P4(部件)	fixed	dist/review/radical4.png	耳部竖段与横段分笔
+山	画法错	A	P4(部件)	fixed	dist/review/radical4.png	左竖+底横折线拆为 V+H
