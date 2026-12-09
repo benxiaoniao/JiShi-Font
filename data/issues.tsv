@@ -602,4 +602,8 @@ char	type	severity	owner	status	fix_specimen	evidence	note
 阝	画法错	A	P4(部件)	fixed	dist/review/radical4.png	耳部竖段与横段分笔
 山	画法错	A	P4(部件)	fixed	dist/review/radical4.png	左竖+底横折线拆为 V+H蓝	结构错	A	P4(部件)	fixed	dist/review/lan_final.png	监 左件原用完整臣，窄框内闭合成日；新增监头(竖+横折+中横)，臣宽占比55
 蓝	画法错	A	P4(部件)	fixed	dist/review/bamboo.png	⺮ 两横同 y=300 重合，竹头散架；改为两横同高左右分开
-监滥篮	结构错	A	P4(部件)	fixed	dist/review/lan_final.png	借 蓝（监头 + 𠂉@right + 皿）
+监滥篮	结构错	A	P4(部件)	fixed	dist/review/lan_final.png	借 蓝（监头 + 𠂉@right + 皿）草	比例错	B	P4(部件)	fixed	dist/review/top_ri.png	日 在宽扁上框只占41%宽居中导致上小下大；新增 日@top/目@top 宽扁变体
+艹	比例错	B	P4(部件)	fixed	dist/review/variant1.png	艹 被横压3.12倍、竖画一起压细；新增 艹@top 按1000×250画布
+扌讠纟土女	比例错	B	P4(部件)	fixed	dist/review/variant1.png	左旁纵向拉3.0-3.8倍、横画被拉粗；新增 @left 按300×1000画布
+全表	比例错	B	P4(渲染)	fixed	dist/review/l1_face.png	字面大小不统一；render 增加 FACE 字面归一(850×800, 上限1.10)
+全表	风格	B	P4(渲染)	fixed	dist/review\kh47.png	横竖对比偏弱(KE_H 0.56→0.47)

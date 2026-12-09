@@ -339,6 +339,12 @@ KE_D = 0.78         # 斜笔宽度系数
 KE_OVER = 0.32      # 端部沿轴重叠（封接缝）
 KE_STEP = 11.0      # 中轴重采样间距
 
+# 字面统一（见 skeleton_to_glyph 末尾）：所有字等比归到同一字面并居中。
+# 只缩中轴、不动笔宽，所以小字放大不会变粗；FACE_GROW 是放大上限。
+FACE_W, FACE_H = 850.0, 800.0
+FACE_CX, FACE_CY = 500.0, 470.0
+FACE_GROW = 1.10
+
 
 def _ke_resample(pts, wms, step=KE_STEP):
     if len(pts) < 2:
@@ -601,8 +607,12 @@ def skeleton_to_glyph(strokes, base_w=KE_BW):
     ys = [p[1] for Lf, Rf, _ in parts for p in Lf + Rf]
     if xs:
         x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
-        s = min(1000.0 / max(x1 - x0, 1e-6), 1000.0 / max(y1 - y0, 1e-6), 1.0)
-        if s < 0.999:
+
+        # 字面统一：把墨迹等比归到 FACE 框并居中。
+        # 只缩放中轴坐标、不动笔宽（笔宽由 base_w 独立给出），所以小字放大后
+        # 笔画不会跟着变粗；上限 FACE_GROW 防止「一」「二」这类少笔字被撑成巨无霸。
+        s = min(FACE_W / max(x1 - x0, 1e-6), FACE_H / max(y1 - y0, 1e-6), FACE_GROW)
+        if abs(s - 1.0) > 0.004:
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
             parts = [([(cx + (px - cx) * s, cy + (py - cy) * s) for px, py in Lf],
                       [(cx + (px - cx) * s, cy + (py - cy) * s) for px, py in Rf], k)
@@ -610,8 +620,12 @@ def skeleton_to_glyph(strokes, base_w=KE_BW):
             xs = [p[0] for Lf, Rf, _ in parts for p in Lf + Rf]
             ys = [p[1] for Lf, Rf, _ in parts for p in Lf + Rf]
             x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
-        dx = max(0.0, -x0) - max(0.0, x1 - 1000.0)
-        dy = max(0.0, -120.0 - y0) - max(0.0, y1 - 880.0)
+        # 归到字面中心（FACE_CX / FACE_CY），再给夹紧量让超框字回界内
+        tx = FACE_CX - (x0 + x1) / 2
+        ty = FACE_CY - (y0 + y1) / 2
+        x0, x1, y0, y1 = x0 + tx, x1 + tx, y0 + ty, y1 + ty
+        dx = tx + max(0.0, -x0) - max(0.0, x1 - 1000.0)
+        dy = ty + max(0.0, -120.0 - y0) - max(0.0, y1 - 880.0)
         if abs(dx) > 1e-6 or abs(dy) > 1e-6:
             parts = [([(px + dx, py + dy) for px, py in Lf],
                       [(px + dx, py + dy) for px, py in Rf], k)
