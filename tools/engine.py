@@ -56,10 +56,17 @@ def default_boxes(op, ratio=None):
         w = (1000 - 2 * 30) / 3
         return [(0, 0, w, 1000), (w + 30, 0, w, 1000), (2 * (w + 30), 0, w, 1000)]
     if op == '⿳':
-        h = (1000 - 2 * 30) / 3
-        return [(0, 0, 1000, h), (0, h + 30, 1000, h), (0, 2 * (h + 30), 1000, h)]
+        # 三段不能等分：⿳ 的字绝大多数是「小头 + 中段 + 大底座」（赢嬴瀛、
+        # 意章童、曼），三等分会把底座压成三条竖线。28/28/44 是宋体的常态。
+        gap = 30
+        avail = 1000 - 2 * gap
+        h1 = avail * 0.28
+        h2 = avail * 0.28
+        h3 = avail - h1 - h2
+        return [(0, 0, 1000, h1), (0, h1 + gap, 1000, h2),
+                (0, h1 + h2 + 2 * gap, 1000, h3)]
     if op == '⿴':  # 全包围
-        return [(0, 0, 1000, 1000), (210, 210, 580, 580)]
+        return [(0, 0, 1000, 1000), (190, 190, 620, 620)]
     if op == '⿵':  # 上包下（同、风）
         return [(0, 0, 1000, 1000), (210, 240, 580, 660)]
     if op == '⿶':  # 下包上（凶、画）
@@ -373,6 +380,14 @@ class Assembler:
                 cap = 2.6
                 if not explicit:
                     nw = w * 0.88
+                    x, w = x + (w - nw) / 2, nw
+            # ⿱ 下件横向略收：宋体上下结构的下件基本不超过字宽的 94%，
+            # 满宽撑上去会让 官/合/寺/目 的横比上件鼓出一圈，整字发胖。
+            if op == '⿱' and i == 1 and not explicit:
+                wide = isinstance(kid, str) and (kid in BASE_PARTS or kid in
+                       ('一', '二', '三', '丨', '工', '土', '王', '十', '大', '人', '八', '儿'))
+                if not wide:
+                    nw = w * 0.94
                     x, w = x + (w - nw) / 2, nw
             fsk = fit(sk, (x, y, w, h),
                       preserve=isinstance(kid, str) and kid in PRESERVE,

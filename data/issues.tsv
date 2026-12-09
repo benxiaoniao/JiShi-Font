@@ -606,4 +606,10 @@ char	type	severity	owner	status	fix_specimen	evidence	note
 艹	比例错	B	P4(部件)	fixed	dist/review/variant1.png	艹 被横压3.12倍、竖画一起压细；新增 艹@top 按1000×250画布
 扌讠纟土女	比例错	B	P4(部件)	fixed	dist/review/variant1.png	左旁纵向拉3.0-3.8倍、横画被拉粗；新增 @left 按300×1000画布
 全表	比例错	B	P4(渲染)	fixed	dist/review/l1_face.png	字面大小不统一；render 增加 FACE 字面归一(850×800, 上限1.10)
-全表	风格	B	P4(渲染)	fixed	dist/review\kh47.png	横竖对比偏弱(KE_H 0.56→0.47)
+全表	风格	B	P4(渲染)	fixed	dist/review\kh47.png	横竖对比偏弱(KE_H 0.56→0.47)赢嬴瀛	结构错	A	P4(布局)	fixed	dist/review/fix_all.png	⿳ 三等分导致底座月贝凡压成三条竖线；改 28/28/44
+管答算等第简	比例错	B	P4(布局)	fixed	dist/review/fix_all.png	⿱ 下件满宽撑鼓；下件横向收 0.94
+置罢	比例错	B	P4(部件)	fixed	dist/review/fix_c.png	罒 被横压后中两竖消失；新增 罒@top(1000×250)
+答合会	比例错	B	P4(部件)	fixed	dist/review/fix_c.png	人 作字头被压成一条横；新增 人@top
+点照黑	比例错	B	P4(部件)	fixed	dist/review/fix_d.png	灬 被纵拉成四条长斜线；新增 灬@bottom 短楔点
+国园困	比例错	B	P4(布局)	fixed	dist/review/fix_d.png	⿴ 内框 580 太紧、内件仅占53%；放大到620
+闲间闻	画法错	C	P4(部件)	fixed	dist/review/fix_d.png	门 左竖起点与顶横同高、端帽重叠不足，左上留豁口

@@ -76,7 +76,8 @@
   **通用规则：变体画布的长宽比要等于目标框的比例**（左旁≈300×1000、上件≈1000×250），
   这样落位 sx≈sy≈1，笔画不被拉变形。反过来，画方形画布再让它去填窄高框，
   横会被拉粗、竖会被压细，横竖对比直接反掉。
-  当前已有：艹@top ⺮@top 宀@top 日@top 目@top 扌@left 讠@left 纟@left 土@left 女@left。
+  当前已有：艹@top ⺮@top 宀@top 日@top 目@top 罒@top 人@top 灬@bottom
+  扌@left 讠@left 纟@left 土@left 女@left。
   排期用 `tools/suggest_variants.py` 看榜单，别靠猜。
 
 ### 4.2 拆字表（data/decomp/*.txt）
