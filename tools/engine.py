@@ -14,6 +14,12 @@
 """
 import json, pathlib, re, math
 
+# 位置变体扩展库：导入即向 components.COMPONENTS 增量注册（缺库时静默跳过）
+try:
+    import components_extra  # noqa: F401
+except ImportError:
+    pass
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OPS = set('⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻')
 ARITY = {'⿰':2,'⿱':2,'⿲':3,'⿳':3,'⿴':2,'⿵':2,'⿶':2,'⿷':2,
@@ -164,6 +170,8 @@ SQUARE_PARTS = frozenset('口囗日目田白曰旦且巴巳甲由申电皿四')
 FLAT_PARTS = frozenset('艹⺮宀穴冖罒覀雨髟彐彑丷')
 # 底座件：作为 ⿱ 下件时本就宽扁，卡方圆比例会把底座压窄、整字下半发空（蓝 的皿 452 宽）
 BASE_PARTS = frozenset('皿血灬心儿八')
+# ⿲ 中间窄件：列宽固定 26%，配合 @middle 窄位骨架使用
+NARROW_MIDDLE = frozenset('瓜刂讠纟丿丨丶')
 
 BASE_W = 86          # 与 render.BASE_W 一致（设计单位笔宽）
 LOCAL_D0 = 0.45      # 部件级目标墨迹密度（刻体横已细，防过度减细成发丝）
@@ -308,27 +316,36 @@ class Assembler:
             sks.append(sk)
         out = []
         names = [k for k in kids if isinstance(k, str)]
-        # ⿲ 按各件自然宽度分配列宽（瓣/辨/辩/辫 的辛是宽件、瓜/刂/讠/纟是窄件，
-        # 平均三分会把辛压窄、把窄件拉宽）
+        # ⿲ 列宽：中间是窄件（瓜刂讠纟…）时固定占 26%，两侧平分剩余；
+        # 否则按各件自然宽度分配（瓣 的辛是宽件、瓜是窄件，平均三分会把辛
+        # 压窄、把窄件拉宽）。窄件用 @middle 变体，画布本就窄，1:1 落位。
         if op == '⿲' and not explicit and len(sks) == 3:
             gap = 100.0
             avail = 1000.0 - 2 * gap
-            nat = []
-            for sk in sks:
-                if not sk:
-                    nat.append(1.0)
-                    continue
-                b = bbox(sk)
-                nat.append(max(b[2] - b[0], 1.0))
-            tot = sum(nat)
-            raw = [max(200.0, min(560.0, avail * v / tot)) for v in nat]
-            k = avail / sum(raw)
-            x = 0.0
-            bl = []
-            for v in raw:
-                wv = v * k
-                bl.append((x, 0.0, wv, 1000.0))
-                x += wv + gap
+            mid = kids[1] if isinstance(kids[1], str) else None
+            if mid in NARROW_MIDDLE:
+                mw = avail * 0.29
+                sw = (avail - mw) / 2
+                bl = [(0.0, 0.0, sw, 1000.0),
+                      (sw + gap, 0.0, mw, 1000.0),
+                      (sw + gap + mw + gap, 0.0, sw, 1000.0)]
+            else:
+                nat = []
+                for sk in sks:
+                    if not sk:
+                        nat.append(1.0)
+                        continue
+                    b = bbox(sk)
+                    nat.append(max(b[2] - b[0], 1.0))
+                tot = sum(nat)
+                raw = [max(200.0, min(560.0, avail * v / tot)) for v in nat]
+                k = avail / sum(raw)
+                x = 0.0
+                bl = []
+                for v in raw:
+                    wv = v * k
+                    bl.append((x, 0.0, wv, 1000.0))
+                    x += wv + gap
         for i, (kid, sk, box) in enumerate(zip(kids, sks, bl)):
             x, y, w, h = box
             if not explicit:
@@ -360,6 +377,10 @@ class Assembler:
             fsk = fit(sk, (x, y, w, h),
                       preserve=isinstance(kid, str) and kid in PRESERVE,
                       ratio_cap=cap)
+            # 窄位中间件比两侧细一档：208 宽的框里放三条 78 宽的竖线必然粘连，
+            # 宋体在瓣/辨 中也是中件偏细
+            if op == '⿲' and i == 1 and isinstance(kid, str) and kid in NARROW_MIDDLE:
+                fsk = [[st[0], st[1] * 0.76] + list(st[2:]) for st in fsk]
             if self.trace_enabled:
                 label = kid if isinstance(kid, str) else 'expr'
                 # ⿲辛瓜辛 这类同层同名部件：加序号区分，否则诊断工具会把
