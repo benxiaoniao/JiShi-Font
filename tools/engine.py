@@ -179,6 +179,8 @@ FLAT_PARTS = frozenset('艹⺮宀穴冖罒覀雨髟彐彑丷')
 BASE_PARTS = frozenset('皿血灬心儿八')
 # ⿲ 中间窄件：列宽固定 26%，配合 @middle 窄位骨架使用
 NARROW_MIDDLE = frozenset('瓜刂讠纟丿丨丶')
+# ⿰ 右件里「横向展开、笔画又少」的字：通高会被拉成一根竖钩，改占 90% 高居中
+RIGHT_SHORT = frozenset('也己已巳巴几儿九匕力刀乃乙')
 
 BASE_W = 86          # 与 render.BASE_W 一致（设计单位笔宽）
 LOCAL_D0 = 0.45      # 部件级目标墨迹密度（刻体横已细，防过度减细成发丝）
@@ -381,6 +383,11 @@ class Assembler:
                 if not explicit:
                     nw = w * 0.88
                     x, w = x + (w - nw) / 2, nw
+            # ⿰ 右件若是「也/己/巴/力/刀」这类横向展开的少笔字，通高会被拉成
+            # 一根竖钩（地/他/她 都踩过）。宋体里它们比左旁略矮、垂直居中。
+            if op == '⿰' and i == 1 and isinstance(kid, str) and kid in RIGHT_SHORT:
+                nh = h * 0.90
+                y, h = y + (h - nh) / 2, nh
             # ⿱ 下件横向略收：宋体上下结构的下件基本不超过字宽的 94%，
             # 满宽撑上去会让 官/合/寺/目 的横比上件鼓出一圈，整字发胖。
             if op == '⿱' and i == 1 and not explicit:
