@@ -600,4 +600,6 @@ char	type	severity	owner	status	fix_specimen	evidence	note
 月	画法错	A	P4(部件)	fixed	dist/review/radical4.png	上横+右竖+钩一笔拆为 H/V/钩三笔
 讠	画法错	A	P4(部件)	fixed	dist/review/radical4.png	横折提一笔拆为 H/V/提三笔
 阝	画法错	A	P4(部件)	fixed	dist/review/radical4.png	耳部竖段与横段分笔
-山	画法错	A	P4(部件)	fixed	dist/review/radical4.png	左竖+底横折线拆为 V+H
+山	画法错	A	P4(部件)	fixed	dist/review/radical4.png	左竖+底横折线拆为 V+H蓝	结构错	A	P4(部件)	fixed	dist/review/lan_final.png	监 左件原用完整臣，窄框内闭合成日；新增监头(竖+横折+中横)，臣宽占比55
+蓝	画法错	A	P4(部件)	fixed	dist/review/bamboo.png	⺮ 两横同 y=300 重合，竹头散架；改为两横同高左右分开
+监滥篮	结构错	A	P4(部件)	fixed	dist/review/lan_final.png	借 蓝（监头 + 𠂉@right + 皿）
