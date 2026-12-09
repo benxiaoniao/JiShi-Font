@@ -1,0 +1,592 @@
+char	type	severity	owner	status	fix_specimen	evidence	note
+昌	结构错	A	P2(布局)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿱日日 默认间隙40<笔宽70，上下日横画粘连成单框，读作目/冒；需加大⿱间隙或内缩; P3 局部减细+子框间隙修复
+鳖	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿱敝鱼 鱼挤入小子框横画叠成实心黑块，底部认不出; P3 局部减细+子框间隙修复
+廖	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸广 内件横画叠成实心黑块，底部认不出; P3 局部减细+子框间隙修复
+羹	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	羔+美 横画过密叠成实心条，整体近实心; P3 局部减细+子框间隙修复
+巍	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	山+魏 魏部挤压缩成实心块; P3 局部减细+子框间隙修复
+鹰	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	广+倠+鸟 多部件挤压近实心; P3 局部减细+子框间隙修复
+彝	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	彐+米+糸+廾 笔画极多叠成实心; P3 局部减细+子框间隙修复
+蘸	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	艹+酉+隹+灬 极繁近实心; P3 局部减细+子框间隙修复
+纂	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⺮+目+大+糸 底部叠成实心条; P3 局部减细+子框间隙修复
+攀	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	木+爻+木+大+手 中部叠成实心条; P3 局部减细+子框间隙修复
+靡	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸麻非 非部横画叠实心，与糜/磨/摩/魔不可区分; P3 局部减细+子框间隙修复
+糜	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸麻米 米部叠实心，与靡/磨/摩/魔不可区分; P3 局部减细+子框间隙修复
+磨	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸麻石 石部口框叠实心; P3 局部减细+子框间隙修复
+摩	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸麻手 手部叠实心; P3 局部减细+子框间隙修复
+魔	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	⿸麻鬼 鬼部叠实心; P3 局部减细+子框间隙修复
+囊	过密	A	P1/P2(内核)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	极繁独体 多框叠加近实心; P3 局部减细+子框间隙修复
+唱	结构错	B	P2(布局)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	口+昌 昌部粘连继承，读作口+目; P3 局部减细+子框间隙修复
+猖	结构错	B	P2(布局)	fixed	dist/review/p3_A18.png	dist/review/p3_A18.png	犭+昌 昌部粘连继承; P3 局部减细+子框间隙修复
+断	结构错	B	P3(逐字)	open		dist/review/verify_A.png	米+乚+斤 左部近似失真
+鼎	结构错	B	P3(逐字)	open		dist/review/verify_A.png	目+爿+片 结构近似
+兜	结构错	B	P3(逐字)	open		dist/review/verify_A.png	白+儿+卩 结构近似
+乖	结构错	B	P3(逐字)	open		dist/review/verify_A.png	千+北 结构近似
+弗	结构错	B	P3(逐字)	open		dist/review/verify_A.png	弓+丿+丨 笔顺结构近似
+鼠	结构错	B	P3(逐字)	open		dist/review/verify_A.png	独体象形 笔画散乱近似
+舞	结构错	B	P3(逐字)	open		dist/review/verify_A.png	多横+舛 结构散乱
+襄	结构错	B	P3(逐字)	open		dist/review/verify_A.png	多框+衣 结构散乱
+燕	结构错	B	P3(逐字)	open		dist/review/verify_A.png	廿+北+口+灬 结构近似
+舆	结构错	B	P3(逐字)	open		dist/review/verify_A.png	臼+车+廾 结构近似
+凿	结构错	B	P3(逐字)	open		dist/review/verify_A.png	业+凵+干 结构近似
+詹	结构错	B	P3(逐字)	open		dist/review/verify_A.png	厃+八+言 结构近似
+皋	结构错	B	P3(逐字)	open		dist/review/l1_004.png	白+本 结构近似
+豪	结构错	B	P3(逐字)	open		dist/review/l1_004.png	亠+口+豕 结构近似
+毫	结构错	B	P3(逐字)	open		dist/review/l1_004.png	亠+口+毛 结构近似
+冒	结构错	B	P3(逐字)	open		dist/review/l1_008.png	上部应为冃而非日
+肄	结构错	B	P3(逐字)	open		dist/review/l1_014.png	匕+矢+聿 结构近似
+裔	结构错	B	P3(逐字)	open		dist/review/l1_014.png	衣+冏 结构近似
+蜀	结构错	B	P3(逐字)	open		dist/review/l1_011.png	罒+勹+虫 结构近似
+黍	结构错	B	P3(逐字)	open		dist/review/l1_011.png	禾+人+氺 结构近似
+舜	结构错	B	P3(逐字)	open		dist/review/l1_011.png	爫++舛 结构近似
+肆	结构错	B	P3(逐字)	open		dist/review/l1_011.png	镸+聿 结构近似
+爱	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	底部友/夂 变形; P2 宽高比约束+位置变体修复
+宾	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	宀+兵 结构变形; P2 宽高比约束+位置变体修复
+秉	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	禾+彐 变形; P2 宽高比约束+位置变体修复
+步	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	止+少 变形; P2 宽高比约束+位置变体修复
+曹	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	一+曲+日 变形; P2 宽高比约束+位置变体修复
+敖	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	土+方+攵 散乱; P2 宽高比约束+位置变体修复
+傲	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	亻+敖 继承敖散乱; P2 宽高比约束+位置变体修复
+懊	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	忄+敖 继承敖散乱; P2 宽高比约束+位置变体修复
+澳	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	氵+敖 继承敖散乱; P2 宽高比约束+位置变体修复
+熬	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	敖+灬 继承敖散乱; P2 宽高比约束+位置变体修复
+斑	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	王+文+王 文部挤压; P2 宽高比约束+位置变体修复
+卑	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	白+丿+十 变形; P2 宽高比约束+位置变体修复
+辟	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	尸+口+辛 变形; P2 宽高比约束+位置变体修复
+乘	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	禾+北 变形; P2 宽高比约束+位置变体修复
+春	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	𡗗+日 变形; P2 宽高比约束+位置变体修复
+奉	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	三+人+手 变形; P2 宽高比约束+位置变体修复
+帝	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	亠+丷+冖+巾 变形; P2 宽高比约束+位置变体修复
+旁	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	亠+丷+冖+方 变形; P2 宽高比约束+位置变体修复
+尝	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	⺌+冖+云 变形; P2 宽高比约束+位置变体修复
+巢	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	巛+果 变形; P2 宽高比约束+位置变体修复
+朝	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	龺+月 变形; P2 宽高比约束+位置变体修复
+承	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	了+三+水 变形; P2 宽高比约束+位置变体修复
+齿	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	止+人+凵 变形; P2 宽高比约束+位置变体修复
+匙	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	是+匕 变形; P2 宽高比约束+位置变体修复
+典	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	曲+八 变形; P2 宽高比约束+位置变体修复
+丢	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	丿+去 变形; P2 宽高比约束+位置变体修复
+毒	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	龶+毋 变形; P2 宽高比约束+位置变体修复
+段	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	左部变形; P2 宽高比约束+位置变体修复
+盾	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	厂+目 变形; P2 宽高比约束+位置变体修复
+遁	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	辶+盾 继承盾变形; P2 宽高比约束+位置变体修复
+堕	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	阝+有+土 变形; P2 宽高比约束+位置变体修复
+贰	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	弋+二+贝 变形; P2 宽高比约束+位置变体修复
+复	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	𠂉+日+夂 变形; P2 宽高比约束+位置变体修复
+恭	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	共+⺗ 变形; P2 宽高比约束+位置变体修复
+骨	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	上部框变形; P2 宽高比约束+位置变体修复
+龟	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	象形近似; P2 宽高比约束+位置变体修复
+毁	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	臼+工+殳 变形; P2 宽高比约束+位置变体修复
+惠	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	叀+心 变形; P2 宽高比约束+位置变体修复
+脊	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	上半变形; P2 宽高比约束+位置变体修复
+祭	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	癶+示 变形; P2 宽高比约束+位置变体修复
+紧	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	臤+糸 变形; P2 宽高比约束+位置变体修复
+举	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	兴+手 变形; P2 宽高比约束+位置变体修复
+留	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	卯+田 变形; P2 宽高比约束+位置变体修复
+酋	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	丷+酉 变形; P2 宽高比约束+位置变体修复
+单	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	丷+田+十 变形; P2 宽高比约束+位置变体修复
+党	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	⺌++儿 变形; P2 宽高比约束+位置变体修复
+黑	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	里+灬 变形; P2 宽高比约束+位置变体修复
+侯	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	亻+矢 变形; P2 宽高比约束+位置变体修复
+虎	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	虍+儿 变形; P2 宽高比约束+位置变体修复
+壶	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	士+冖+业 变形; P2 宽高比约束+位置变体修复
+临	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	左部变形; P2 宽高比约束+位置变体修复
+鲁	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	鱼+日 鱼部挤压; P2 宽高比约束+位置变体修复
+量	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	日+一+里 变形; P2 宽高比约束+位置变体修复
+普	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	並+日 变形; P2 宽高比约束+位置变体修复
+强	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	弓+虽 变形; P2 宽高比约束+位置变体修复
+牵	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	大+冖+牛 变形; P2 宽高比约束+位置变体修复
+乾	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	龺+乞 变形; P2 宽高比约束+位置变体修复
+善	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	羊+口 变形; P2 宽高比约束+位置变体修复
+兽	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	丷+田+一+口 变形; P2 宽高比约束+位置变体修复
+疏	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	疋+㐬 变形; P2 宽高比约束+位置变体修复
+威	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	戊+女 变形; P2 宽高比约束+位置变体修复
+微	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	彳+山+一+几+攵 变形; P2 宽高比约束+位置变体修复
+寅	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	宀+一+由+八 变形; P2 宽高比约束+位置变体修复
+殷	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	㐆+殳 变形; P2 宽高比约束+位置变体修复
+庸	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	广+肀+用 变形; P2 宽高比约束+位置变体修复
+雍	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	亠+乡+隹 变形; P2 宽高比约束+位置变体修复
+载	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	十+戈+车 变形; P2 宽高比约束+位置变体修复
+赞	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	先+先+贝 变形; P2 宽高比约束+位置变体修复
+肇	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	户+攵+聿 变形; P2 宽高比约束+位置变体修复
+甄	变形	B	P3(逐字)	fixed	dist/review/p2_bianxing70.png	dist/review/p2_bianxing70.png	西+土+瓦 变形; P2 宽高比约束+位置变体修复
+鳞	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	鱼+粦 鱼部横画粘连、整体过密; P3 局部减细+子框间隙修复
+鼻	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	自+畀+廾 过密; P3 局部减细+子框间隙修复
+餐	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	歺+又+食 过密; P3 局部减细+子框间隙修复
+辨	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辛+讠+辛 中部挤压; P3 局部减细+子框间隙修复
+辩	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辛+讠+辛 中部挤压; P3 局部减细+子框间隙修复
+辫	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辛+纟+辛 中部挤压; P3 局部减细+子框间隙修复
+矗	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	直×3 过密; P3 局部减细+子框间隙修复
+篡	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	⺮+目+大+厶 过密; P3 局部减细+子框间隙修复
+嚼	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	口+爵 过密; P3 局部减细+子框间隙修复
+攫	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+瞿 过密; P3 局部减细+子框间隙修复
+爵	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	爫+罒+艮+寸 过密; P3 局部减细+子框间隙修复
+徽	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	彳+山+一+糸+攵 过密; P3 局部减细+子框间隙修复
+慧	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	丰+丰+彐+心 过密; P3 局部减细+子框间隙修复
+冀	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	北+田+共 过密; P3 局部减细+子框间隙修复
+激	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+白+方+攵 过密; P3 局部减细+子框间隙修复
+籍	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	⺮+耒+昔 过密; P3 局部减细+子框间隙修复
+疆	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	弓+土+畺 过密; P3 局部减细+子框间隙修复
+髓	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	骨+隋 过密; P3 局部减细+子框间隙修复
+螺	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	虫+累 过密; P3 局部减细+子框间隙修复
+骡	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	马+累 过密; P3 局部减细+子框间隙修复
+癌	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	疒+品+山 过密; P3 局部减细+子框间隙修复
+蔼	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+讠+曷 过密; P3 局部减细+子框间隙修复
+隘	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	阝+益 过密; P3 局部减细+子框间隙修复
+翱	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	皋+羽 过密; P3 局部减细+子框间隙修复
+霸	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	雨+革+月 过密; P3 局部减细+子框间隙修复
+瓣	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辛+瓜+辛 过密; P3 局部减细+子框间隙修复
+褒	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	亠+保+衣 过密; P3 局部减细+子框间隙修复
+薄	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+氵+甫+寸 过密; P3 局部减细+子框间隙修复
+暴	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	日+共+氺 过密; P3 局部减细+子框间隙修复
+爆	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	火+暴 过密; P3 局部减细+子框间隙修复
+碑	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	石+卑 过密; P3 局部减细+子框间隙修复
+惫	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	备+心 过密; P3 局部减细+子框间隙修复
+蹦	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+崩 过密; P3 局部减细+子框间隙修复
+鄙	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	啚+ 过密; P3 局部减细+子框间隙修复
+碧	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	王+白+石 过密; P3 局部减细+子框间隙修复
+蓖	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹++比 过密; P3 局部减细+子框间隙修复
+蔽	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+敝 过密; P3 局部减细+子框间隙修复
+弊	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	敝+廾 过密; P3 局部减细+子框间隙修复
+壁	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辟+土 过密; P3 局部减细+子框间隙修复
+臂	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辟+月 过密; P3 局部减细+子框间隙修复
+避	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	辶+辟 过密; P3 局部减细+子框间隙修复
+鞭	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	革+便 过密; P3 局部减细+子框间隙修复
+膘	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	月+票 过密; P3 局部减细+子框间隙修复
+憋	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	敝+心 过密; P3 局部减细+子框间隙修复
+瘪	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	疒+自+仑 过密; P3 局部减细+子框间隙修复
+濒	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+步+页 过密; P3 局部减细+子框间隙修复
+博	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	十+甫+寸 过密; P3 局部减细+子框间隙修复
+搏	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+尃 过密; P3 局部减细+子框间隙修复
+膊	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	月+尃 过密; P3 局部减细+子框间隙修复
+簿	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	⺮++尃 过密; P3 局部减细+子框间隙修复
+擦	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+察 过密; P3 局部减细+子框间隙修复
+蔡	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+祭 过密; P3 局部减细+子框间隙修复
+藏	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+臧 过密; P3 局部减细+子框间隙修复
+操	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+品+木 过密; P3 局部减细+子框间隙修复
+糙	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	米+造 过密; P3 局部减细+子框间隙修复
+槽	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	木+曹 过密; P3 局部减细+子框间隙修复
+蹭	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+曾 过密; P3 局部减细+子框间隙修复
+察	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	宀+祭 过密; P3 局部减细+子框间隙修复
+颤	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	亶+页 过密; P3 局部减细+子框间隙修复
+嘲	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	口+朝 过密; P3 局部减细+子框间隙修复
+潮	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+朝 过密; P3 局部减细+子框间隙修复
+掣	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	制+手 过密; P3 局部减细+子框间隙修复
+澈	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+育+攵 过密; P3 局部减细+子框间隙修复
+撑	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+掌 过密; P3 局部减细+子框间隙修复
+橙	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	木+登 过密; P3 局部减细+子框间隙修复
+惩	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	征+心 过密; P3 局部减细+子框间隙修复
+澄	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+登 过密; P3 局部减细+子框间隙修复
+畴	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	田+寿 过密; P3 局部减细+子框间隙修复
+踌	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+寿 过密; P3 局部减细+子框间隙修复
+橱	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	木+厨 过密; P3 局部减细+子框间隙修复
+躇	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+著 过密; P3 局部减细+子框间隙修复
+揣	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+耑 过密; P3 局部减细+子框间隙修复
+喘	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	口+耑 过密; P3 局部减细+子框间隙修复
+窗	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	穴+囱 过密; P3 局部减细+子框间隙修复
+幢	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	巾+童 过密; P3 局部减细+子框间隙修复
+椿	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	木+春 过密; P3 局部减细+子框间隙修复
+醇	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	酉+享 过密; P3 局部减细+子框间隙修复
+蠢	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	春+虫×2 过密; P3 局部减细+子框间隙修复
+戳	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	翟+戈 过密; P3 局部减细+子框间隙修复
+磁	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	石+兹 过密; P3 局部减细+子框间隙修复
+慈	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	兹+心 过密; P3 局部减细+子框间隙修复
+葱	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+匆+心 过密; P3 局部减细+子框间隙修复
+簇	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	⺮+族 过密; P3 局部减细+子框间隙修复
+蹿	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+窜 过密; P3 局部减细+子框间隙修复
+磋	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	石+差 过密; P3 局部减细+子框间隙修复
+撮	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	扌+最 过密; P3 局部减细+子框间隙修复
+傣	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	亻+泰 过密; P3 局部减细+子框间隙修复
+戴	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	土+田+共+戈 过密; P3 局部减细+子框间隙修复
+蹈	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+舀 过密; P3 局部减细+子框间隙修复
+稻	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	禾+舀 过密; P3 局部减细+子框间隙修复
+蹬	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	足+登 过密; P3 局部减细+子框间隙修复
+瞪	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	目+登 过密; P3 局部减细+子框间隙修复
+滴	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+啇 过密; P3 局部减细+子框间隙修复
+嫡	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	女+啇 过密; P3 局部减细+子框间隙修复
+颠	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	真+页 过密; P3 局部减细+子框间隙修复
+滇	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	氵+真 过密; P3 局部减细+子框间隙修复
+靛	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	青+定 过密; P3 局部减细+子框间隙修复
+奠	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	酋+大 过密; P3 局部减细+子框间隙修复
+殿	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	尸+共+殳 过密; P3 局部减细+子框间隙修复
+碟	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	石+枼 过密; P3 局部减细+子框间隙修复
+蝶	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	虫+枼 过密; P3 局部减细+子框间隙修复
+叠	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	又×3+冖+且 过密; P3 局部减细+子框间隙修复
+董	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	艹+重 过密; P3 局部减细+子框间隙修复
+懂	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	忄+董 过密; P3 局部减细+子框间隙修复
+督	过密	B	P1/P2(内核)	fixed	dist/review/p3_guomi120.png	dist/review/p3_guomi120.png	叔+目 过密; P3 局部减细+子框间隙修复
+蹲	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	足+尊 过密
+墩	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	土+敦 过密
+掇	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	扌+叕 过密
+遏	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	辶+曷 过密
+鄂	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	咢+阝 过密
+额	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	客+页 过密
+繁	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	每+攵+糸 过密
+藩	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	艹+氵+番 过密
+翻	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	番+羽 过密
+樊	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	木+爻+木+大 过密
+敷	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	甫+方+攵 过密
+孵	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	卵+孚 过密
+缝	过密	B	P1/P2(内核)	open		dist/review/l1_003.png	纟+逢 过密
+腐	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	府+肉 过密
+覆	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	覀+復 过密
+釜	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	父+金 过密
+赣	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	章+夂+贡 过密
+篙	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	⺮+高 过密
+膏	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	高+月 过密
+糕	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	米+羔 过密
+歌	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	哥+欠 过密
+搁	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	扌+阁 过密
+葛	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	艹+曷 过密
+辜	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	古+辛 过密
+箍	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	⺮+扌+匝 过密
+鼓	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	壴+支 过密
+雇	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	户+隹 过密
+寡	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	宀+页+分 过密
+褂	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	衤+卦 过密
+罐	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	缶+雚 过密
+灌	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	氵+雚 过密
+裹	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	衣+果 过密
+骸	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	骨+亥 过密
+憨	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	敢+心 过密
+寒	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	宀+井+八+冫 过密
+喊	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	口+咸 过密
+翰	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	龺+羽 过密
+撼	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	扌+感 过密
+壕	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	土+豪 过密
+嚎	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	口+豪 过密
+嘿	过密	B	P1/P2(内核)	open		dist/review/l1_004.png	口+黑 过密
+衡	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	彳+鱼+大+亍 过密
+鸿	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	氵+工+鸟 过密
+喉	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	口+侯 过密
+猴	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	犭+侯 过密
+糊	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	米+胡 过密
+磺	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	石+黄 过密
+簧	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	⺮+黄 过密
+豁	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	害+谷 过密
+霍	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	雨+隹 过密
+稽	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	禾+尤+旨 过密
+棘	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	朿+朿 过密
+嫉	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	女+疾 过密
+蓟	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	艹+鱼+刂 过密
+嘉	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	壴+加 过密
+煎	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	前+灬 过密
+槛	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	木+监 过密
+键	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	钅+建 过密
+箭	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	⺮+前 过密
+僵	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	亻+畺 过密
+酱	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	将+酉 过密
+蕉	过密	B	P1/P2(内核)	open		dist/review/l1_005.png	艹+焦 过密
+搅	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	扌+觉 过密
+缴	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	纟+敫 过密
+剿	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	巢+刂 过密
+截	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	十+戈+隹 过密
+睫	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	目+疌 过密
+竭	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	立+曷 过密
+解	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	角+刀+牛 过密
+藉	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	艹++昔 过密
+襟	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	衤+禁 过密
+谨	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	讠+堇 过密
+兢	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	克+克 过密
+鲸	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	鱼+京 过密
+警	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	敬+言 过密
+静	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	青+争 过密
+厩	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	厂+既 过密
+舅	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	臼+男 过密
+鞠	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	革+匊 过密
+聚	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	取+乑 过密
+撅	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	扌+厥 过密
+喀	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	口+客 过密
+慷	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	忄+康 过密
+糠	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	米+康 过密
+靠	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	告+非 过密
+磕	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	石+盍 过密
+窥	过密	B	P1/P2(内核)	open		dist/review/l1_006.png	穴+规 过密
+葵	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	艹+癸 过密
+魁	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	鬼+斗 过密
+廓	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	广+郭 过密
+喇	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	口+剌 过密
+辣	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	辛+束 过密
+赖	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	束+负 过密
+篮	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	⺮+监 过密
+澜	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	氵+阑 过密
+揽	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	扌+览 过密
+懒	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	忄+赖 过密
+镭	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	钅+雷 过密
+儡	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	亻+畾 过密
+擂	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	扌+雷 过密
+黎	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	禾+勹+丿+人+氺 过密
+篱	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	⺮+离 过密
+鲤	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	鱼+里 过密
+璃	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	王+离 过密
+镰	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	钅+廉 过密
+廉	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	广+兼 过密
+燎	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	火+寮 过密
+寥	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	宀+ 过密
+撂	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	扌+畧 过密
+磷	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	石+粦 过密
+霖	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	雨+林 过密
+馏	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	饣+留 过密
+瘤	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	疒+留 过密
+窿	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	穴+隆 过密
+麓	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	林+鹿 过密
+露	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	雨+路 过密
+戮	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	翏+戈 过密
+履	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	尸+復 过密
+屡	过密	B	P1/P2(内核)	open		dist/review/l1_007.png	尸+娄 过密
+嘛	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	口+麻 过密
+瞒	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	目+㒼 过密
+莽	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+犬+廾 过密
+貌	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	豸+皃 过密
+酶	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	酉+每 过密
+霉	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	雨+每 过密
+寐	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	宀++未 过密
+檬	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	木+蒙 过密
+醚	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	酉+迷 过密
+蜜	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	宀+必+虫 过密
+幂	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	冖+日+大+巾 过密
+藐	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+貌 过密
+蔑	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+罒+戍 过密
+螟	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	虫+冥 过密
+谬	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	讠+翏 过密
+摹	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	莫+手 过密
+蘑	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+磨 过密
+寞	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	宀+莫 过密
+穆	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	禾+白+小+彡 过密
+嫩	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	女+敕+攵 过密
+霓	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	雨+兒 过密
+腻	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	月+贰 过密
+蔫	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+焉 过密
+碾	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	石+展 过密
+撵	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	扌+辇 过密
+酿	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	酉+良 过密
+孽	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	薛+子 过密
+凝	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	冫+疑 过密
+懦	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	忄+需 过密
+糯	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	米+需 过密
+藕	过密	B	P1/P2(内核)	open		dist/review/l1_008.png	艹+耦 过密
+湃	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	氵+拜 过密
+磐	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	般+石 过密
+耪	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	耒+旁 过密
+裴	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	非+衣 过密
+喷	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	口+贲 过密
+澎	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	氵+彭 过密
+篷	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	⺮+逢 过密
+膨	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	月+彭 过密
+捧	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	扌+奉 过密
+碰	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	石+並 过密
+霹	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	雨+辟 过密
+劈	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	辟+刀 过密
+啤	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	口+卑 过密
+僻	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	亻+辟 过密
+譬	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	辟+言 过密
+飘	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	票+风 过密
+瓢	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	票+瓜 过密
+撇	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	扌+敝 过密
+瞥	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	敝+目 过密
+曝	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	日+暴 过密
+瀑	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	氵+暴 过密
+戚	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	戊+尗 过密
+旗	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	方+𠂉+其 过密
+契	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	㓞+大 过密
+器	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	口×4+犬 过密
+谦	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	讠+兼 过密
+黔	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	黑+今 过密
+潜	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	氵+替 过密
+遣	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	辶+䠣 过密
+嵌	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	山+甘+欠 过密
+墙	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	土+啬 过密
+橇	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	木+毳 过密
+敲	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	高+攴 过密
+瞧	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	目+焦 过密
+撬	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	扌+毳 过密
+翘	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	尧+羽 过密
+擒	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	扌+禽 过密
+寝	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	宀+爿+ 过密
+擎	过密	B	P1/P2(内核)	open		dist/review/l1_009.png	敬+手 过密
+颧	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	雚+页 过密
+醛	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	酉+全 过密
+瘸	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	疒+加+肉 过密
+瓤	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	襄+瓜 过密
+蓉	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	艹+容 过密
+融	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	鬲+虫 过密
+蠕	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	虫+需 过密
+褥	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	衤+辱 过密
+蕊	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	艹+心×3 过密
+撒	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	扌+散 过密
+鳃	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	鱼+思 过密
+桑	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	又×3+木 过密
+嗓	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	口+桑 过密
+傻	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	亻+囟+夂 过密
+煽	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	火+扇 过密
+擅	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	扌+亶 过密
+赡	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	贝+詹 过密
+膳	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	月+善 过密
+裳	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	尚+衣 过密
+摄	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	扌+聂 过密
+誓	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	折+言 过密
+嗜	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	口+耆 过密
+噬	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	口+筮 过密
+释	过密	B	P1/P2(内核)	open		dist/review/l1_010.png	采+睪 过密
+蔬	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	艹+疏 过密
+薯	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	艹+署 过密
+墅	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	野+土 过密
+数	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	米+女+攵 过密
+漱	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	氵+束+欠 过密
+霜	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	雨+相 过密
+睡	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	目+垂 过密
+瞬	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	目+舜 过密
+撕	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	扌+斯 过密
+嘶	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	口+斯 过密
+嗣	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	口+册+司 过密
+擞	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	扌+数 过密
+嗽	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	口+束+欠 过密
+僳	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	亻+粟 过密
+酸	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	酉+夋 过密
+算	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	⺮+目+廾 过密
+穗	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	禾+惠 过密
+隧	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	阝+遂 过密
+蓑	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	艹+衰 过密
+獭	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	犭+赖 过密
+蹋	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	足+昜 过密
+瘫	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	疒+难 过密
+檀	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	木+亶 过密
+藤	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	艹+月+滕 过密
+腾	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	月+駦 过密
+誊	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	𠔉+言 过密
+题	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	是+页 过密
+替	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	夫+夫+日 过密
+嚏	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	口+疐 过密
+舔	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	舌+忝 过密
+瞳	过密	B	P1/P2(内核)	open		dist/review/l1_011.png	目+童 过密
+湍	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	氵+耑 过密
+臀	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	殿+月 过密
+唾	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	口+垂 过密
+豌	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	豆+宛 过密
+碗	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	石+宛 过密
+腕	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	月+宛 过密
+潍	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	氵+维 过密
+蔚	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	艹+尉 过密
+魏	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	委+鬼 过密
+瘟	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	疒+昷 过密
+稳	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	禾+急 过密
+嗡	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	口+翁 过密
+斡	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	龺+人+斗 过密
+雾	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	雨+务 过密
+嘻	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	口+喜 过密
+膝	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	月+桼 过密
+犀	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	尸+氺+牛 过密
+檄	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	木+白+方+攵 过密
+袭	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	龙+衣 过密
+隙	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	阝+小+日+小 过密
+瞎	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	目+害 过密
+霞	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	雨+叚 过密
+辖	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	车+害 过密
+掀	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	扌+欣 过密
+鲜	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	鱼+羊 过密
+献	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	南+犬 过密
+镶	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	钅+襄 过密
+橡	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	木+象 过密
+霄	过密	B	P1/P2(内核)	open		dist/review/l1_012.png	雨+肖 过密
+哮	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+孝 过密
+嚣	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口×4+页 过密
+啸	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+肃 过密
+楔	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	木+契 过密
+歇	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	曷+欠 过密
+携	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	扌+隽 过密
+械	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	木+戒 过密
+蟹	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	解+虫 过密
+懈	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	忄+解 过密
+薪	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	艹+新 过密
+醒	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	酉+星 过密
+熊	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	能+灬 过密
+嗅	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+臭 过密
+墟	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	土+虚 过密
+嘘	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+虚 过密
+蓄	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	艹+畜 过密
+絮	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	如+糸 过密
+喧	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+宣 过密
+癣	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	疒+鲜 过密
+薛	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	艹+𠂤+辛 过密
+熏	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	千+黑 过密
+崖	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	山+厓 过密
+衙	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	彳+吾+亍 过密
+阉	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	门+奄 过密
+蜒	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	虫+延 过密
+颜	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	彦+页 过密
+演	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	氵+寅 过密
+堰	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	土+匽 过密
+宴	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	宀+日+女 过密
+邀	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	辶+敫 过密
+耀	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	光+翟 过密
+噎	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	口+壹 过密
+腋	过密	B	P1/P2(内核)	open		dist/review/l1_013.png	月+夜 过密
+臆	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	月+意 过密
+毅	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	豙+殳 过密
+翼	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	羽+田+共 过密
+淫	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	氵++壬 过密
+隐	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	阝+急 过密
+樱	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	木+婴 过密
+缨	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	纟+婴 过密
+蝇	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	虫+黾 过密
+赢	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	亡+口+月+贝+凡 过密
+影	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	景+彡 过密
+臃	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	月+雍 过密
+虞	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	虍+吴 过密
+隅	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	阝+禺 过密
+遇	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	辶+禺 过密
+御	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	彳+卸+卩 过密
+愈	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	俞+心 过密
+誉	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	兴+言 过密
+豫	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	予+象 过密
+鸳	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	夗+鸟 过密
+辕	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	车+袁 过密
+猿	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	犭+袁 过密
+蕴	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	艹+纟+皿 过密
+攒	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	扌+赞 过密
+葬	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	艹+死+廾 过密
+糟	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	米+曹 过密
+藻	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	艹+氵+品+木 过密
+躁	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	足+喿 过密
+喳	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	口+查 过密
+瞻	过密	B	P1/P2(内核)	open		dist/review/l1_014.png	目+詹 过密
+辗	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	车+展 过密
+湛	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	氵+甚 过密
+瘴	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	疒+章 过密
+遮	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	辶+庶 过密
+蛰	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	执+虫 过密
+辙	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	车+育+攵 过密
+蔗	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	艹+庶 过密
+斟	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	甚+斗 过密
+臻	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	至+秦 过密
+震	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	雨+辰 过密
+蒸	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	艹+丞+灬 过密
+整	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	敕+正 过密
+蜘	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	虫+知 过密
+殖	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	歹+直 过密
+挚	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	执+手 过密
+智	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	知+日 过密
+滞	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	氵+带 过密
+粥	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	弓+米+弓 过密
+骤	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	马+聚 过密
+煮	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	者+灬 过密
+瞩	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	目+属 过密
+撰	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	扌+巽 过密
+篆	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	⺮+ 过密
+赘	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	敖+贝 过密
+啄	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	口+豖 过密
+紫	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	此+糸 过密
+鬃	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	髟+宗 过密
+族	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	方+𠂉+矢 过密
+嘴	过密	B	P1/P2(内核)	open		dist/review/l1_015.png	口+觜 过密
+蘸	过密	A	P4(部件)	open	-	dist/review/v3_dense16.png	v3刻体复检：艹+酉+隹+灬 三层仍并笔，需部件级重排
+攀	过密	A	P4(部件)	open	-	dist/review/v3_dense16.png	v3刻体复检：中部仍叠成实心条
+斑	变形	B	P4(部件)	open	-	dist/review/v3_121.png	v3刻体复检：文部偏右上、王旁高度不足
+醇	结构错	B	P4(部件)	open	-	dist/review/v3_121.png	v3刻体复检：酉过窄、享挤成一团
+蕴	过密	B	P4(部件)	open	-	dist/review/v3_121.png	v3刻体复检：艹偏小、缊挤压
+蓝	结构错	B	P4(部件)	fixed	dist/review/lan_cmp.png	监 上块40%→72%、皿 加底座规则、显式@框；皿 774×175 正常
+啊	结构错	B	P4(部件)	open	-	dist/review/v3_l1_01_001.png	v3刻体复检：口过小偏左上、阝与可错位
+草	结构错	B	P4(部件)	open	-	dist/review/chk_cao.png	v3刻体复检：⿱艹早 比例失衡，十过靠下
+瓣	结构错	B	P4(部件)	open	dist/review/ban_cmp.png	⿲按自然宽分配后辛288/瓜224，但瓜被压成竖条（斜笔窄件压扁）；同族辨刂/辩讠/辫纟
+辨	结构错	B	P4(部件)	open	dist/review/ban_cmp.png	刂两竖间隙过小，窄框内折线件被压扁
+慈	结构错	B	P4(部件)	open	dist/review/xin_cmp.png	心@bottom 已修三点，⿱兹上部笔画粘连成团
+思恋念慧	结构错	B	P4(部件)	fixed	dist/review/xin_cmp.png	心@bottom 新变体，三点不再压扁

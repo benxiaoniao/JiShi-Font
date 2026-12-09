@@ -1,0 +1,19 @@
+# 构建产物与中间文件（字体请本地构建，或从 Releases 获取）
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 临时调试文件
+tmp_*.py
+test*.ttf
+test*.png
+check.png
+out.png
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
